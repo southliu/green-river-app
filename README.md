@@ -1,6 +1,8 @@
-<img src="images/full_icon.png" width="40" height="40" style="vertical-align: middle; margin-right: 8px;"/>
-
-# 绿川旅行
+<p align="center">
+  <img src="images/full_icon.png" width="80" height="80"/>
+  <br/>
+  <span style="font-size: 2em;">绿川旅行</span>
+</p>
 
 ## 下载安装
 
